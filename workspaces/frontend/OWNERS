@@ -1,8 +1,9 @@
 labels:
   - area/frontend
 approvers:
-  - ederign
   - paulovmr
-reviewers:
   - thaorell
+reviewers:
   - caponetto
+emeritus_approvers:
+  - ederign
